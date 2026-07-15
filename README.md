@@ -26,11 +26,11 @@ Trained for 400 episodes. Reward (timesteps survived per episode, max 500) climb
 
 ## Running it
 
-\`\`\`
+```
 python3 -m venv env
 source env/bin/activate
 pip install -r requirements.txt
 python3 train.py
-\`\`\`
+```
 
 Produces `cartpole_model.pt` (trained weights) and `reward_curve.png` (learning curve).
